@@ -258,6 +258,6 @@ flutter pub add libmuslim
 - Package: [pub.dev/packages/libmuslim](https://pub.dev/packages/libmuslim)
 - Dart bindings: [github.com/muslimtify-org/libmuslim-dart](https://github.com/muslimtify-org/libmuslim-dart)
 - The C library and the method research: [github.com/muslimtify-org/libmuslim](https://github.com/muslimtify-org/libmuslim)
-- Full source of Next Prayer: [NEED: repo URL]
+- Full source of Next Prayer: [github.com/muslimtify-org/next-prayer](https://github.com/muslimtify-org/next-prayer)
 
 If your city's mosque publishes a timetable that disagrees with one of the 21 methods by more than two minutes, open an issue with the timetable. That's the most useful bug report this project can get.
